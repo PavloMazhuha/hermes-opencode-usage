@@ -1,0 +1,11 @@
+{
+  "name": "opencode-usage",
+  "label": "OpenCode Usage",
+  "description": "OpenCode Go plan usage windows (5 hours / weekly / monthly) from opencode.ai",
+  "icon": "Gauge",
+  "version": "0.2.0",
+  "tab": {
+    "hidden": true
+  },
+  "api": "plugin_api.py"
+}

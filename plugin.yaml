@@ -1,0 +1,18 @@
+name: opencode-usage
+version: "0.2.0"
+description: >-
+  OpenCode Go plan usage in the Hermes desktop app: a status-bar chip and an
+  OpenCode Usage page showing the rolling 5-hour, weekly and monthly usage
+  windows (percent used and reset time) reported by opencode.ai.
+author: Pavlo Mazhuha
+license: MIT
+homepage: https://github.com/PavloMazhuha/hermes-opencode-usage
+kind: standalone
+requires_hermes: ">=1.0.0"
+requires_env:
+  - name: OPENCODE_GO_API_KEY
+    description: "OpenCode Go API key — used by the plugin's backend to read your plan's usage windows from opencode.ai."
+    url: "https://opencode.ai/"
+    secret: true
+provides_tools: []
+provides_hooks: []
